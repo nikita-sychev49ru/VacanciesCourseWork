@@ -43,7 +43,7 @@ class JsonFileWorker(FileWorker):
     @filename.setter
     def filename(self, new_value: str) -> None:
         """Сеттер для приватного атрибута - имя файла"""
-        
+
         if not new_value.endswith(".json"):
             new_value = new_value.lower().strip() + ".json"
 

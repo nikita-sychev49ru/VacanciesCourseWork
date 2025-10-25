@@ -5,7 +5,6 @@ from typing import Any
 import psycopg2
 
 sys.path.append(str(Path(__file__).parent.parent))
-from config import config
 
 
 class DBManager:

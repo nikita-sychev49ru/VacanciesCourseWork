@@ -8,7 +8,6 @@ from requests import RequestException
 from src.utils import get_salary_value
 
 
-
 class BaseInteraction(ABC):
     """Абстрактный класс для работы с API"""
 
